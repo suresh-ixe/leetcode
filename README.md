@@ -23,8 +23,8 @@ This repository contains my solutions to LeetCode problems, organized and tracke
 |:----------:|:------:|:-----:|:--------:|
 | **Easy**   | 167    | 979  | 17.06%   |
 | **Medium**   | 326    | 2154  | 15.13%   |
-| **Hard**   | 65    | 995  | 6.53%   |
-| **Total**  | **558**| 4128  | **13.52%** |
+| **Hard**   | 65    | 996  | 6.53%   |
+| **Total**  | **558**| 4129  | **13.51%** |
 <!-- LEETCODE_STATS_END -->
 
 ## Languages Used
