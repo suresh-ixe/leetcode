@@ -21,8 +21,8 @@ This repository contains my solutions to LeetCode problems, organized and tracke
 <!-- LEETCODE_STATS_START -->
 | Difficulty | Solved | Total | Progress |
 |:----------:|:------:|:-----:|:--------:|
-| **Easy**   | 167    | 979  | 17.06%   |
-| **Medium**   | 326    | 2154  | 15.13%   |
+| **Easy**   | 166    | 978  | 16.97%   |
+| **Medium**   | 327    | 2155  | 15.17%   |
 | **Hard**   | 65    | 996  | 6.53%   |
 | **Total**  | **558**| 4129  | **13.51%** |
 <!-- LEETCODE_STATS_END -->
