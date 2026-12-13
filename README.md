@@ -21,10 +21,10 @@ This repository contains my solutions to LeetCode problems, organized and tracke
 <!-- LEETCODE_STATS_START -->
 | Difficulty | Solved | Total | Progress |
 |:----------:|:------:|:-----:|:--------:|
-| **Easy**   | 166    | 979  | 16.96%   |
-| **Medium**   | 327    | 2160  | 15.14%   |
-| **Hard**   | 65    | 999  | 6.51%   |
-| **Total**  | **558**| 4138  | **13.48%** |
+| **Easy**   | 166    | 980  | 16.94%   |
+| **Medium**   | 327    | 2162  | 15.12%   |
+| **Hard**   | 65    | 1000  | 6.50%   |
+| **Total**  | **558**| 4142  | **13.47%** |
 <!-- LEETCODE_STATS_END -->
 
 ## Languages Used
